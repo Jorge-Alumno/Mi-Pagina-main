@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Metadatos del documento -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexmov</title>
+    <!-- Importar estilos CSS -->
+    <link rel="stylesheet" href="Css/estilo.css">
+</head>
+<body>
+    <!-- Enlace de accesibilidad para saltar al contenido principal -->
+    <a class="skip-link" href="#main">Saltar al contenido</a>
+    
+    <!-- Encabezado con logo y navegación -->
+    <header>
+        <div class="logo">
+            <img src="logo.png" alt="Logo de la página" />
+        </div>
+        <!-- Barra de navegación principal -->
+        <nav>
+            <ul>
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#beneficios">Beneficios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="login.html">Iniciar Sesión</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+            </ul>
+        </nav> 
+    </header>
+    
+    <!-- Contenido principal -->
+    <main id="main">
+        <!-- Sección de bienvenida con carrusel -->
+        <section id="hero">
+            <h1>Descubre las Mejores Películas en un Solo Lugar</h1>
+            <!-- Carrusel con imágenes de la carpeta imagen/Carousel -->
+            <!-- Controlado por carousel.js -->
+            <div class="carousel" aria-label="Carrusel de películas">
+                <div class="carousel__track-wrapper">
+                    <ul class="carousel__track">
+                        <li class="carousel__slide current-slide">
+                            <img src="imagen/Carousel/Cinemator.webp" alt="Película destacada 1">
+                            <p class="carousel__caption">Película destacada 1</p>
+                        </li>
+                        <li class="carousel__slide">
+                            <img src="imagen/Carousel/toy.webp" alt="Película destacada 2">
+                            <p class="carousel__caption">Película destacada 2</p>
+                        </li>
+                        <li class="carousel__slide">
+                            <img src="imagen/Carousel/max.webp" alt="Película destacada 3">
+                            <p class="carousel__caption">Película destacada 3</p>
+                        </li>
+                        <li class="carousel__slide">
+                            <img src="imagen/Carousel/pirata.webp" alt="Película destacada 4">
+                            <p class="carousel__caption">Película destacada 4</p>
+                        </li>
+                    </ul>
+                </div>
+                <button class="carousel__button carousel__button--prev" aria-label="Anterior">‹</button>
+                <button class="carousel__button carousel__button--next" aria-label="Siguiente">›</button>
+                <div class="carousel__nav" aria-label="Navegación del carrusel">
+                    <button class="current-slide" aria-label="Slide 1"></button>
+                    <button aria-label="Slide 2"></button>
+                    <button aria-label="Slide 3"></button>
+                    <button aria-label="Slide 4"></button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer id="contacto">
+        <!-- Pie de página con información de contacto -->
+        <h2>Contacto</h2>
+        <address>
+            Email: <a href="mailto:info@peliculas.com">info@peliculas.com</a><br>
+            Teléfono: +34 123 456 789<br>
+            Dirección: Calle Ficticia 123, Ciudad, País
+        </address>
+    </footer>
+    
+    <!-- Script del carrusel para controlar las diapositivas -->
+    <script src="js/carousel.js"></script>
+</body>
+</html>
